@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VisImp: Datenschutzerklärung</title>
+<style>
+/* One column of text in the colours of index.html. System fonts only: this page loads nothing from another server. */
+:root {
+  --paper: #ffffff; --ink: #0d1424; --muted: #3f4a60; --band: #eef2fa; --line: #cfd7e6; --accent: #0b3d91;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #05070c; --ink: #f4f6fb; --muted: #b9c2d4; --band: #111829; --line: #2a3550; --accent: #ffd60a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #05070c; --ink: #f4f6fb; --muted: #b9c2d4; --band: #111829; --line: #2a3550; --accent: #ffd60a;
+  color-scheme: dark;
+}
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: system-ui, "Helvetica Neue", Arial, sans-serif; font-size: 18px; line-height: 1.6; }
+main, footer { max-width: 70ch; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+main { padding-top: 40px; padding-bottom: 24px; }
+h1, h2 { line-height: 1.2; text-wrap: balance; }
+h1 { font-size: clamp(30px, 6vw, 42px); margin: 0 0 8px; }
+h2 { font-size: 24px; margin: 40px 0 8px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 1.2em; }
+li { margin-bottom: 6px; }
+a { color: var(--accent); }
+.lede { font-size: 20px; }
+.short { background: var(--band); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin: 24px 0; }
+.short ul { margin-bottom: 0; }
+footer { color: var(--muted); font-size: 15px; padding-bottom: 40px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Datenschutzerklärung</h1>
+  <p class="lede">VisImp ist eine App für Android und iPhone. Du stellst eine Frage, die App macht ein Foto und spricht die Antwort. Diese Seite sagt, was dabei mit deinen Daten geschieht.</p>
+
+  <div class="short">
+    <ul>
+      <li>Foto und Frage bleiben auf deinem Telefon. Die App speichert beides nicht. Eine Ausnahme bei der Spracherkennung auf Android steht unter <a href="#mikrofon">Mikrofon und Spracherkennung</a>.</li>
+      <li>Es gibt kein Konto, keine Werbung und keine Auswertung deines Verhaltens.</li>
+      <li>Nur wenn du „Antwort vom Server“ selbst einschaltest und zustimmst, gehen Foto und Frage an einen Server an der Hochschule Mainz.</li>
+    </ul>
+  </div>
+
+  <h2 id="kontakt">Wer verantwortlich ist</h2>
+  <p>VisImp ist ein Masterprojekt an der Hochschule Mainz im Wintersemester 2026/27. Verantwortlich für die App und diese Seite:</p>
+  <p>Nuno Ferreira<br><a href="mailto:nuno2002ferreira@gmail.com">nuno2002ferreira@gmail.com</a></p>
+
+  <h2 id="kamera">Kamera und Foto</h2>
+  <p>Die App braucht die Kamera, um zu sehen, was vor dir liegt. Das Foto entsteht erst, wenn du eine Frage stellst oder die Umgebung beschreiben lässt. Ein Modell auf deinem Telefon wertet es aus. Das Foto liegt dabei nur im Arbeitsspeicher. Die App legt es nicht in deiner Fotosammlung und nicht in einer Datei ab.</p>
+
+  <h2 id="mikrofon">Mikrofon und Spracherkennung</h2>
+  <p>Die App braucht das Mikrofon, um deine Frage zu hören. Die Spracherkennung deines Telefons macht daraus Text. Die App speichert keine Tonaufnahme.</p>
+  <ul>
+    <li><strong>iPhone:</strong> Die Erkennung läuft immer auf dem iPhone selbst, ohne Internet.</li>
+    <li><strong>Android:</strong> Ab Android 12 läuft sie mit dem Sprachpaket für die Erkennung ohne Internet auf dem Telefon. Fehlt es oder ist dein Android älter, nutzt die App die Spracherkennung, die auf deinem Telefon eingestellt ist. Sie kann die Aufnahme an ihren Anbieter schicken, bei vielen Telefonen ist das Google. Dafür gilt die Datenschutzerklärung dieses Anbieters.</li>
+  </ul>
+
+  <h2 id="server">Antwort vom Server</h2>
+  <p>Manche Fassungen der App haben in den Einstellungen den Schalter „Antwort vom Server“. Er ist ausgeschaltet, bis du ihn einschaltest. Beim ersten Einschalten fragt die App nach deiner Zustimmung.</p>
+  <ul>
+    <li>Eingeschaltet schickt die App dein Foto und deine Frage als Text verschlüsselt an einen Server an der Hochschule Mainz, den das Projekt nutzt. Die Antwort kommt dann nach wenigen Sekunden.</li>
+    <li>Die Verbindung läuft über den Dienst Cloudflare, der sie auf dem Weg entschlüsselt und an den Server weitergibt.</li>
+    <li>Der Server braucht Foto und Frage nur, um die Antwort zu berechnen. Das Team hat festgelegt, dass er sie danach nicht aufheben und nicht in ein Protokoll schreiben darf.</li>
+    <li>Tonaufnahmen gehen nie an den Server.</li>
+    <li>Du nimmst die Zustimmung zurück, indem du den Schalter wieder ausschaltest. Dann antwortet das Modell auf deinem Telefon.</li>
+  </ul>
+  <p>Grundlage ist deine Einwilligung nach Artikel 6 Absatz 1 Buchstabe a der Datenschutz-Grundverordnung.</p>
+
+  <h2 id="speichern">Was gespeichert wird, wie lange, und wie du es löschst</h2>
+  <ul>
+    <li><strong>Fotos, Fragen und Antworten:</strong> nur im Arbeitsspeicher, solange die App sie braucht. Spätestens wenn du die App schließt, sind sie weg.</li>
+    <li><strong>Einstellungen:</strong> etwa Sprechtempo, Hell oder Dunkel und deine Zustimmung zum Server. Sie liegen bei der App auf deinem Telefon und nicht beim Team. Sie bleiben, bis du die App löschst.</li>
+    <li><strong>Löschen:</strong> Löschst du die App, sind auch ihre Einstellungen und Modelle gelöscht. Beim Team liegen keine Daten von dir.</li>
+  </ul>
+
+  <h2 id="verteilung">Test über TestFlight und Google Play</h2>
+  <p>Im Test bekommst du die App über TestFlight von Apple oder über Google Play. Apple und Google verarbeiten dabei eigene Daten, etwa deine Anmeldung, die Installation und Absturzberichte, wenn du sie teilst. Dafür gelten die Datenschutzerklärungen von Apple und Google. Schickst du dem Team eine Rückmeldung, lies vorher, ob auf einem Bildschirmfoto Menschen oder private Dinge zu sehen sind.</p>
+
+  <h2 id="seite">Diese Seite</h2>
+  <p>Diese Seite liegt bei GitHub Pages. GitHub sieht beim Aufruf deine IP-Adresse und kann sie in Protokollen speichern. Die Seite selbst setzt keine Cookies und lädt nichts von anderen Servern.</p>
+
+  <h2 id="rechte">Deine Rechte</h2>
+  <p>Du hast die Rechte aus der Datenschutz-Grundverordnung: Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Beschwerde bei einer Aufsichtsbehörde. Schreib dazu an die Adresse unter „Wer verantwortlich ist“.</p>
+
+  <h2 id="english" lang="en">In English</h2>
+  <p lang="en">VisImp answers spoken questions about a photo. The photo and your question stay on your phone and are not stored. Speech recognition runs on the phone; on Android before version 12 or without the offline language pack the phone’s own recognizer may send audio to its provider. Only if you switch on “Answer from the server” and agree, the photo and the question go, encrypted, to a server at Hochschule Mainz via Cloudflare; the server needs them only to compute the answer, and the team's rule is that it must not keep or log them. There is no account, no advertising and no tracking. Deleting the app deletes its settings and models.</p>
+</main>
+<footer>
+  <p>Stand: 25.11.2026 · <a href="index.html">VisImp</a> · Masterprojekt Hochschule Mainz · Wintersemester 2026/27</p>
+</footer>
+</body>
+</html>
