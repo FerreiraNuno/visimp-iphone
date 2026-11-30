@@ -45,6 +45,7 @@ footer { color: var(--muted); font-size: 15px; padding-bottom: 40px; }
       <li>Foto und Frage bleiben auf deinem Telefon. Die App speichert beides nicht. Eine Ausnahme bei der Spracherkennung auf Android steht unter <a href="#mikrofon">Mikrofon und Spracherkennung</a>.</li>
       <li>Es gibt kein Konto, keine Werbung und keine Auswertung deines Verhaltens.</li>
       <li>Nur wenn du „Antwort vom Server“ selbst einschaltest und zustimmst, gehen Foto und Frage an einen Server an der Hochschule Mainz.</li>
+      <li>Auf iPhones mit iOS 17 oder 18 lädt die App ihre Modelle erst nach deiner Zustimmung von Hugging Face in den USA, siehe <a href="#modell-laden">Modell laden unter iOS 17 und 18</a>.</li>
     </ul>
   </div>
 
@@ -81,7 +82,10 @@ footer { color: var(--muted); font-size: 15px; padding-bottom: 40px; }
   </ul>
 
   <h2 id="verteilung">Test über TestFlight und Google Play</h2>
-  <p>Im Test bekommst du die App über TestFlight von Apple oder über Google Play. Apple und Google verarbeiten dabei eigene Daten, etwa deine Anmeldung, die Installation und Absturzberichte, wenn du sie teilst. Dafür gelten die Datenschutzerklärungen von Apple und Google. Schickst du dem Team eine Rückmeldung, lies vorher, ob auf einem Bildschirmfoto Menschen oder private Dinge zu sehen sind.</p>
+  <p>Im Test bekommst du die App über TestFlight von Apple oder über Google Play. Apple und Google verarbeiten dabei eigene Daten, etwa deine Anmeldung, die Installation und Absturzberichte, wenn du sie teilst. Dafür gelten die Datenschutzerklärungen von Apple und Google. Auf iPhones mit iOS 26 oder neuer lädt iOS die Modelle zusammen mit der App von Apple; die App selbst baut dafür keine Verbindung auf. Schickst du dem Team eine Rückmeldung, lies vorher, ob auf einem Bildschirmfoto Menschen oder private Dinge zu sehen sind.</p>
+
+  <h2 id="modell-laden">Modell laden unter iOS 17 und 18</h2>
+  <p>Auf iPhones mit iOS 17 oder 18 lädt die App ihre zwei Modelle beim ersten Start von Hugging Face, aber erst, wenn du im Dialog „Laden“ wählst. Anbieter ist Hugging Face, Inc. in den USA; Niederlassung in der EU ist Hugging Face SAS, 9 rue des Colonnes, 75002 Paris. Hugging Face bekommt dabei deine IP-Adresse, die Uhrzeit und Angaben zu Gerät und System und speichert sie nach eigener Erklärung. Die App schickt kein Foto, keine Frage und keine Kennung mit und nimmt keine Cookies an. Für Hugging Face gibt es keinen Angemessenheitsbeschluss der EU-Kommission, und Hugging Face ist nicht nach dem EU-US Data Privacy Framework zertifiziert. Deine Daten können dort weniger geschützt sein, etwa vor dem Zugriff von Behörden. Grundlage ist deine Einwilligung nach Artikel 6 Absatz 1 Buchstabe a und Artikel 49 Absatz 1 Buchstabe a der Datenschutz-Grundverordnung. Datenschutzerklärung von Hugging Face: <a href="https://huggingface.co/privacy">https://huggingface.co/privacy</a></p>
 
   <h2 id="seite">Diese Seite</h2>
   <p>Diese Seite liegt bei GitHub Pages. GitHub sieht beim Aufruf deine IP-Adresse und kann sie in Protokollen speichern. Die Seite selbst setzt keine Cookies und lädt nichts von anderen Servern.</p>
@@ -90,10 +94,10 @@ footer { color: var(--muted); font-size: 15px; padding-bottom: 40px; }
   <p>Du hast die Rechte aus der Datenschutz-Grundverordnung: Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Beschwerde bei einer Aufsichtsbehörde. Schreib dazu an die Adresse unter „Wer verantwortlich ist“.</p>
 
   <h2 id="english" lang="en">In English</h2>
-  <p lang="en">VisImp answers spoken questions about a photo. The photo and your question stay on your phone and are not stored. Speech recognition runs on the phone; on Android before version 12 or without the offline language pack the phone’s own recognizer may send audio to its provider. Only if you switch on “Answer from the server” and agree, the photo and the question go, encrypted, to a server at Hochschule Mainz via Cloudflare; the server needs them only to compute the answer, and the team's rule is that it must not keep or log them. There is no account, no advertising and no tracking. Deleting the app deletes its settings and models.</p>
+  <p lang="en">VisImp answers spoken questions about a photo. The photo and your question stay on your phone and are not stored. Speech recognition runs on the phone; on Android before version 12 or without the offline language pack the phone’s own recognizer may send audio to its provider. Only if you switch on “Answer from the server” and agree, the photo and the question go, encrypted, to a server at Hochschule Mainz via Cloudflare; the server needs them only to compute the answer, and the team's rule is that it must not keep or log them. On iPhones with iOS 26 or later, iOS downloads the models from Apple together with the app; the app itself opens no connection for them. On iPhones with iOS 17 or 18, the app downloads its two models from Hugging Face, Inc. in the USA only after you choose “Laden” (Download) in its dialog; Hugging Face then receives your IP address, the time and details of your device and system. The app sends no photo, no question and no identifier and accepts no cookies. There is no EU adequacy decision for Hugging Face, so your data may be less protected there; the legal basis is your consent under Article 6(1)(a) and Article 49(1)(a) GDPR. There is no account, no advertising and no tracking. Deleting the app deletes its settings and models.</p>
 </main>
 <footer>
-  <p>Stand: 25.11.2026 · <a href="index.html">VisImp</a> · Masterprojekt Hochschule Mainz · Wintersemester 2026/27</p>
+  <p>Stand: 26.11.2026 · <a href="index.html">VisImp</a> · Masterprojekt Hochschule Mainz · Wintersemester 2026/27</p>
 </footer>
 </body>
 </html>
