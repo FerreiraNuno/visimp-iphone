@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>VisImp: Datenschutzerklärung</title>
+<title>EverydaySight: Datenschutzerklärung</title>
 <style>
 /* One column of text in the colours of index.html. System fonts only: this page loads nothing from another server. */
 :root {
@@ -38,19 +38,19 @@ footer { color: var(--muted); font-size: 15px; padding-bottom: 40px; }
 <body>
 <main>
   <h1>Datenschutzerklärung</h1>
-  <p class="lede">VisImp ist eine App für Android und iPhone. Du stellst eine Frage, die App macht ein Foto und spricht die Antwort. Diese Seite sagt, was dabei mit deinen Daten geschieht.</p>
+  <p class="lede">EverydaySight ist eine App für Android und iPhone. Du stellst eine Frage, die App macht ein Foto und spricht die Antwort. Diese Seite sagt, was dabei mit deinen Daten geschieht.</p>
 
   <div class="short">
     <ul>
       <li>Ohne deine Zustimmung zum Server bleiben Foto und Frage auf deinem Telefon. Die App speichert beides nicht. Eine Ausnahme bei der Spracherkennung auf Android steht unter <a href="#mikrofon">Mikrofon und Spracherkennung</a>.</li>
-      <li>Es gibt kein Konto, keine Werbung und keine Auswertung deines Verhaltens.</li>
+      <li>Es gibt kein Konto, keine Werbung und keine Auswertung deines Verhaltens. Nur wenn du selbst eine Rückmeldung per Mail schickst, bekommt das Team Angaben zu deinem Telefon und Zahlen zu deiner Nutzung am selben Tag, siehe <a href="#rueckmeldung">Rückmeldung per Mail</a>.</li>
       <li>Nur wenn du „Antwort vom Server“ wählst und zustimmst, gehen Foto und Frage an einen Server an der Hochschule Mainz.</li>
       <li>Auf iPhones mit iOS 17 oder 18 lädt die App ihre Modelle erst nach deiner Zustimmung von Hugging Face in den USA, siehe <a href="#modell-laden">Modell laden unter iOS 17 und 18</a>.</li>
     </ul>
   </div>
 
   <h2 id="kontakt">Wer verantwortlich ist</h2>
-  <p>VisImp ist ein Masterprojekt an der Hochschule Mainz im Wintersemester 2026/27. Verantwortlich für die App und diese Seite:</p>
+  <p>EverydaySight entsteht im Masterprojekt VisImp an der Hochschule Mainz im Wintersemester 2026/27. Verantwortlich für die App und diese Seite:</p>
   <p>Nuno Ferreira<br><a href="mailto:nuno2002ferreira@gmail.com">nuno2002ferreira@gmail.com</a></p>
 
   <h2 id="kamera">Kamera und Foto</h2>
@@ -79,11 +79,30 @@ footer { color: var(--muted); font-size: 15px; padding-bottom: 40px; }
   <ul>
     <li><strong>Fotos, Fragen und Antworten:</strong> nur im Arbeitsspeicher, solange die App sie braucht. Spätestens wenn du die App schließt, sind sie weg.</li>
     <li><strong>Einstellungen:</strong> etwa Sprechtempo, Hell oder Dunkel und deine Zustimmung zum Server. Sie liegen bei der App auf deinem Telefon und nicht beim Team. Sie bleiben, bis du die App löschst.</li>
-    <li><strong>Löschen:</strong> Löschst du die App, sind auch ihre Einstellungen und Modelle gelöscht. Beim Team liegen keine Daten von dir.</li>
+    <li><strong>Löschen:</strong> Löschst du die App, sind auch ihre Einstellungen und Modelle gelöscht. Beim Team liegen nur Rückmeldungen, die du selbst schickst, per Mail oder über TestFlight, siehe <a href="#rueckmeldung">Rückmeldung per Mail</a> und <a href="#verteilung">Test über TestFlight und Google Play</a>.</li>
   </ul>
 
+  <h2 id="rueckmeldung">Rückmeldung per Mail</h2>
+  <p>„Rückmeldung geben“ in den Einstellungen und „Feedback“ auf dem Hauptbildschirm öffnen eine fertige Mail in deiner E-Mail-App. Die App selbst sendet dabei nichts und nutzt kein Netz. Abschicken musst du die Mail selbst, dann verschickt sie deine E-Mail-App über den Anbieter deines Postfachs. Die Mail geht an die vier Teammitglieder, an ihre Adressen bei der Hochschule Mainz: an Florian, mit Nuno, David und Moritz in Kopie. Du siehst alle vier Adressen, und die vier sehen deine Adresse und den Namen, den dein Postfach mitschickt.</p>
+  <ul>
+    <li>Oben stehen feste Fragen für deine Antworten. Darunter schreibt die App diese Angaben:
+      <ul>
+        <li>Version der App</li>
+        <li>Handymodell und Version des Systems</li>
+        <li>deine Testgruppe und die Testschalter</li>
+        <li>alle Einstellungen</li>
+        <li>ob TalkBack oder VoiceOver läuft</li>
+        <li>Zahlen zum heutigen Tag: wie viele Fragen und Beschreibungen es gab, wer geantwortet hat, wie lange die Antworten dauerten, wie oft nichts gefunden wurde und ob du heute einen Testschalter umgestellt hast</li>
+      </ul>
+    </li>
+    <li>Die Mail enthält keinen Text aus deinen Fragen oder den Antworten der App und kein Foto.</li>
+    <li>Bitte häng keine Fotos und keine Bildschirmfotos an. Sie können deine Wohnung, andere Menschen oder private Dinge zeigen.</li>
+    <li>Nur die vier lesen die Mails. Florian überträgt die Antworten in eine Tabelle für den Projektbericht, mit einem Kürzel statt deines Namens und deiner Adresse. Die vier löschen die Mails 6 Monate nach Eingang. Danach lässt sich das Kürzel niemandem mehr zuordnen.</li>
+  </ul>
+  <p>Grundlage ist deine Einwilligung nach Artikel 6 Absatz 1 Buchstabe a der Datenschutz-Grundverordnung: Du entscheidest selbst, ob du die Mail abschickst und was du hineinschreibst. Willst du, dass das Team deine Mail früher löscht, schreib an die Adresse unter „Wer verantwortlich ist“.</p>
+
   <h2 id="verteilung">Test über TestFlight und Google Play</h2>
-  <p>Im Test bekommst du die App über TestFlight von Apple oder über Google Play. Apple und Google verarbeiten dabei eigene Daten, etwa deine Anmeldung, die Installation und Absturzberichte, wenn du sie teilst. Dafür gelten die Datenschutzerklärungen von Apple und Google. Auf iPhones mit iOS 26 oder neuer lädt iOS die Modelle zusammen mit der App von Apple; die App selbst baut dafür keine Verbindung auf. Schickst du dem Team eine Rückmeldung, lies vorher, ob auf einem Bildschirmfoto Menschen oder private Dinge zu sehen sind.</p>
+  <p>Im Test bekommst du die App über TestFlight von Apple oder über Google Play. Apple und Google verarbeiten dabei eigene Daten, etwa deine Anmeldung, die Installation und Absturzberichte, wenn du sie teilst. Dafür gelten die Datenschutzerklärungen von Apple und Google. Auf iPhones mit iOS 26 oder neuer lädt iOS die Modelle zusammen mit der App von Apple; die App selbst baut dafür keine Verbindung auf. Über TestFlight kannst du dem Team auch eine Rückmeldung mit Bildschirmfoto schicken. Häng dort bitte kein Bildschirmfoto an, das andere Menschen oder private Dinge zeigen kann.</p>
 
   <h2 id="modell-laden">Modell laden unter iOS 17 und 18</h2>
   <p>Auf iPhones mit iOS 17 oder 18 lädt die App ihre zwei Modelle beim ersten Start von Hugging Face, aber erst, wenn du im Dialog „Laden“ wählst. Anbieter ist Hugging Face, Inc. in den USA; Niederlassung in der EU ist Hugging Face SAS, 9 rue des Colonnes, 75002 Paris. Hugging Face bekommt dabei deine IP-Adresse, die Uhrzeit und Angaben zu Gerät und System und speichert sie nach eigener Erklärung. Die App schickt kein Foto, keine Frage und keine Kennung mit und nimmt keine Cookies an. Für Hugging Face gibt es keinen Angemessenheitsbeschluss der EU-Kommission, und Hugging Face ist nicht nach dem EU-US Data Privacy Framework zertifiziert. Deine Daten können dort weniger geschützt sein, etwa vor dem Zugriff von Behörden. Grundlage ist deine Einwilligung nach Artikel 6 Absatz 1 Buchstabe a und Artikel 49 Absatz 1 Buchstabe a der Datenschutz-Grundverordnung. Datenschutzerklärung von Hugging Face: <a href="https://huggingface.co/privacy">https://huggingface.co/privacy</a></p>
@@ -95,10 +114,10 @@ footer { color: var(--muted); font-size: 15px; padding-bottom: 40px; }
   <p>Du hast die Rechte aus der Datenschutz-Grundverordnung: Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Beschwerde bei einer Aufsichtsbehörde. Schreib dazu an die Adresse unter „Wer verantwortlich ist“.</p>
 
   <h2 id="english" lang="en">In English</h2>
-  <p lang="en">VisImp answers spoken questions about a photo. Unless you choose the server (see below), the photo and your question stay on your phone; they are never stored. Speech recognition runs on the phone; on Android before version 12 or without the offline language pack the phone’s own recognizer may send audio to its provider. On first start the test versions ask how to answer: “Antwort vom Server” (Answer from the server) or “Nur auf dem Handy” (Only on the phone). Only if you choose the server and agree does the server become the default: the photo and the question go, encrypted, to a server at Hochschule Mainz via Cloudflare, Inc. (USA, certified under the EU-US Data Privacy Framework), which decrypts them on the way; without internet or a reply from the server, the model on the phone answers if it is already downloaded. Cloudflare sees your IP address and counts requests per address to briefly block one that sends too many; the team sees the address of a rejected request briefly in Cloudflare's overview and stores no IP addresses. The server needs photo and question only to compute the answer, and the team's rule is that it must not keep or log them. You can switch this off in the settings at any time. Legal basis: your consent, Article 6(1)(a) GDPR; for counting requests per IP address, the team's legitimate interest in protecting the server from overload, Article 6(1)(f). On iPhones with iOS 26 or later, iOS downloads the models from Apple together with the app; the app itself opens no connection for them. On iPhones with iOS 17 or 18, the app downloads its two models from Hugging Face, Inc. in the USA only after you choose “Laden” (Download) in its dialog; Hugging Face then receives your IP address, the time and details of your device and system. The app sends no photo, no question and no identifier and accepts no cookies. There is no EU adequacy decision for Hugging Face, so your data may be less protected there; the legal basis is your consent under Article 6(1)(a) and Article 49(1)(a) GDPR. There is no account, no advertising and no tracking. Deleting the app deletes its settings and models.</p>
+  <p lang="en">EverydaySight answers spoken questions about a photo. Unless you choose the server (see below), the photo and your question stay on your phone; they are never stored. Speech recognition runs on the phone; on Android before version 12 or without the offline language pack the phone’s own recognizer may send audio to its provider. On first start the test versions ask how to answer: “Antwort vom Server” (Answer from the server) or “Nur auf dem Handy” (Only on the phone). Only if you choose the server and agree does the server become the default: the photo and the question go, encrypted, to a server at Hochschule Mainz via Cloudflare, Inc. (USA, certified under the EU-US Data Privacy Framework), which decrypts them on the way; without internet or a reply from the server, the model on the phone answers if it is already downloaded. Cloudflare sees your IP address and counts requests per address to briefly block one that sends too many; the team sees the address of a rejected request briefly in Cloudflare's overview and stores no IP addresses. The server needs photo and question only to compute the answer, and the team's rule is that it must not keep or log them. You can switch this off in the settings at any time. Legal basis: your consent, Article 6(1)(a) GDPR; for counting requests per IP address, the team's legitimate interest in protecting the server from overload, Article 6(1)(f). On iPhones with iOS 26 or later, iOS downloads the models from Apple together with the app; the app itself opens no connection for them. On iPhones with iOS 17 or 18, the app downloads its two models from Hugging Face, Inc. in the USA only after you choose “Laden” (Download) in its dialog; Hugging Face then receives your IP address, the time and details of your device and system. The app sends no photo, no question and no identifier and accepts no cookies. There is no EU adequacy decision for Hugging Face, so your data may be less protected there; the legal basis is your consent under Article 6(1)(a) and Article 49(1)(a) GDPR. “Rückmeldung geben” (Send feedback) in the settings and “Feedback” on the main screen open a prepared email in your email app; the app itself sends nothing and uses no network. You send it yourself, through your email provider, to the Hochschule Mainz addresses of the four team members: to Florian, with Nuno, David and Moritz in copy. You see all four addresses, and all four see your address and the name your mailbox sends. Below fixed questions for your answers, the app adds the app version, phone model and system version, your test group, the test switches and all settings, whether TalkBack or VoiceOver is on, and today’s counts: how many questions and descriptions, who answered, how long answers took, how often nothing was found and whether you changed a test switch today. The email contains no text from your questions or the app’s answers and no photo. Please do not attach any photos or screenshots; they can show your home, other people or private items. Only the four read the emails; Florian copies the answers into a table for the project report, with a short code instead of your name and address. The four delete the emails 6 months after receipt; after that, the short code can no longer be linked to anyone. Legal basis: your consent, Article 6(1)(a) GDPR, since you decide whether to send the email and what to write in it. To have your email deleted earlier, write to the address under “Wer verantwortlich ist” (Who is responsible). There is no account, no advertising and no tracking; only if you send feedback by email yourself does the team receive details of your phone and counts of your use on that day. TestFlight also lets you send the team feedback with a screenshot; please do not attach one that may show other people or private items. Deleting the app deletes its settings and models; the team holds no data from you except feedback you send yourself by email or through TestFlight.</p>
 </main>
 <footer>
-  <p>Stand: 30.11.2026 · <a href="index.html">VisImp</a> · Masterprojekt Hochschule Mainz · Wintersemester 2026/27</p>
+  <p>Stand: 07.12.2026 · <a href="index.html">EverydaySight</a> · Masterprojekt VisImp, Hochschule Mainz · Wintersemester 2026/27</p>
 </footer>
 </body>
 </html>
